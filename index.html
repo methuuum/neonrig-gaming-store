@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d1d">
+  <title>NEONRIG | Build Beyond Limits</title>
+  <meta name="description" content="Miami-inspired gaming PCs, peripherals and custom PC builder. Interactive storefront prototype.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+  <div class="ambient a1"></div><div class="ambient a2"></div><div class="ambient a3"></div>
+  <div class="announcement"><span class="pulse-dot"></span> THE FUTURE OF GAMING STARTS HERE <span class="announcement-sep">✦</span> <span class="desktop-only">CUSTOM BUILDS • ACCESSORIES • SRI LANKA</span></div>
+  <header class="site-header glass">
+    <div class="container nav-inner">
+      <button class="brand" data-page="home" aria-label="Home"><span class="brand-icon">N<span>✦</span></span><span>NEON<span>RIG</span><small>POWER YOUR PLAY</small></span></button>
+      <nav class="desktop-nav" aria-label="Main navigation"><button class="nav-link active" data-page="home">Home</button><button class="nav-link" data-page="shop">Shop All</button><button class="nav-link" data-page="builder">PC Builder <span class="mini-new">NEW</span></button><button class="nav-link" data-page="lounge">Gaming Lounge <span class="mini-new">NEW</span></button><button class="nav-link" data-page="about">About Us</button><button class="nav-link" data-page="contact">Contact Us</button><button class="nav-link" data-page="orders">My Orders</button></nav>
+      <div class="nav-actions"><button class="icon-btn" id="themeToggle" title="Toggle light/dark mode" aria-label="Toggle theme"><span id="themeIcon">☀</span></button><button class="icon-btn search-nav" data-page="shop" title="Shop products" aria-label="Shop products">⌕</button><button class="icon-btn cart-trigger" id="cartButton" title="Shopping cart" aria-label="Shopping cart">♧<span class="cart-count" id="cartCount">0</span></button><button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button></div>
+    </div>
+    <div class="mobile-nav" id="mobileNav"><button data-page="home">Home</button><button data-page="shop">Shop All</button><button data-page="builder">Custom PC Builder</button><button data-page="lounge">Gaming Lounge</button><button data-page="about">About Us</button><button data-page="contact">Contact Us</button><button data-page="orders">My Orders</button></div>
+  </header>
+  <main id="app" class="container" aria-live="polite"></main>
+  <footer class="footer"><div class="container footer-grid"><div><div class="footer-logo">N<span>✦</span> NEONRIG</div><p>Next-level hardware. Built around you.<br>Miami energy. Sri Lankan ambition.</p></div><div><strong>EXPLORE</strong><button data-page="shop">Gaming Gear</button><button data-page="builder">PC Builder</button><button data-page="lounge">Book Gaming Lounge</button><button data-page="about">About Us</button><button data-page="contact">Contact Us</button><button data-page="orders">Track Demo Orders</button></div><div><strong>STORE INFO</strong><span>Islandwide delivery • Sri Lanka</span><span>Custom PC assembly available</span><span>Customer support: details coming soon</span></div><div><strong>DEMO NOTICE</strong><span>Prototype storefront — not live commerce.</span><span>Product prices & stock are examples.</span><button data-page="admin">Admin Demo →</button></div></div><div class="container footer-bottom">© 2026 NEONRIG · Concept store prototype <span>DESIGNED TO PLAY DIFFERENT ✦</span></div></footer>
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div><aside id="cartDrawer" class="cart-drawer glass" aria-label="Cart"><div class="drawer-head"><div><small>YOUR SELECTION</small><h2>Shopping cart <span id="drawerCount">(0)</span></h2></div><button class="round-close" id="closeCart" aria-label="Close cart">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom" id="cartBottom"></div></aside>
+  <div id="modalOverlay" class="modal-overlay hidden"><div class="modal glass" role="dialog" aria-modal="true"><button class="round-close modal-close" id="closeModal" aria-label="Close dialog">✕</button><div id="modalBody"></div></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body></html>
